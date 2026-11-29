@@ -1,0 +1,11 @@
+[Unit]
+Description=IMX708 (Camera Module 3) kip kurulumu
+After=systemd-modules-load.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/imx708-setup
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target
